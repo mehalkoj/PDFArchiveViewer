@@ -10,6 +10,11 @@ An intranet web app for browsing large archives of date-named PDFs on a Windows 
 - If a folder can't be read during a rescan, keeps that folder's files from the last good scan
 - Configured entirely in `appsettings.json`, so a new archive needs no code changes
 - Serves files by looking up the category and date in the index, never by a path taken from the request, so users can't reach files outside the archive
+
+<img width="1916" height="953" alt="image" src="https://github.com/user-attachments/assets/cbdd05fb-679d-4277-b8ef-8adba8eec388" />
+<img width="1920" height="947" alt="image" src="https://github.com/user-attachments/assets/688ebbd7-27b0-4c8b-a48a-9ef9243bf389" />
+<img width="1919" height="949" alt="image" src="https://github.com/user-attachments/assets/da35ec7b-1ed9-4c1d-b343-50b69f775f55" />
+
  
 ## Folder layout
  
